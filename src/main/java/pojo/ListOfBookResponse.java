@@ -13,5 +13,4 @@ public class ListOfBookResponse {
 	public void setMylist(List<ListBooks> mylist) {
 		this.mylist = mylist;
 	}
-	
 }
